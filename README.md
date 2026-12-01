@@ -166,6 +166,12 @@ A separate [image-processing project](https://github.com/wonchoe/image-processin
     <td align="center"><img src="assets/mta.png" width="96" alt=""><br><sub><b>Microsoft MTA</b><br>Networking Fundamentals</sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="assets/github-advanced-security-delivery.png" width="96" alt="GitHub Advanced Security Delivery Credential"><br><sub><b>GitHub Advanced Security</b><br>Delivery Credential</sub></td>
+    <td align="center"><img src="assets/github-copilot-enterprise-delivery.png" width="96" alt="GitHub Copilot: Deploying and Scaling AI in the Enterprise Delivery Credential"><br><sub><b>GitHub Copilot: Deploying and Scaling AI in the Enterprise</b><br>Delivery Credential</sub></td>
+    <td align="center"><img src="assets/github-migrations-delivery.png" width="96" alt="GitHub Migrations Delivery Credential"><br><sub><b>GitHub Migrations</b><br>Delivery Credential</sub></td>
+    <td align="center"><img src="assets/github-strategic-partner-fy27.png" width="96" alt="FY27 GitHub Strategic Partner"><br><sub><b>GitHub Strategic Partner</b><br>FY27 · GitHub Partner Program</sub></td>
+  </tr>
+  <tr>
     <td align="center"><img src="assets/badge-claude-bedrock.svg" width="96" alt=""><br><sub><b>Claude with Amazon Bedrock</b><br>Anthropic · September 2026</sub></td>
     <td align="center"><img src="assets/badge-copilot.svg" width="96" alt=""><br><sub><b>GitHub Copilot</b><br>Core Skills · March 2026</sub></td>
     <td align="center"><img src="assets/badge-gh-migrations.svg" width="96" alt=""><br><sub><b>Azure DevOps to GitHub</b><br>Enterprise migrations · December 2025</sub></td>
@@ -174,7 +180,7 @@ A separate [image-processing project](https://github.com/wonchoe/image-processin
 </table>
 </div>
 
-<sub>Eleven in total. The last three are set in this page's own style, because the issuers publish no badge artwork for them.</sub>
+<sub>Fifteen in total. The last three are set in this page's own style, because the issuers publish no badge artwork for them.</sub>
 
 ## Toolbox
 
