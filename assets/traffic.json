@@ -1,12 +1,6 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "days": [
-    {
-      "date": "2026-11-04",
-      "requests": 10360073,
-      "pageViews": 722070,
-      "uniques": 253824
-    },
     {
       "date": "2026-11-05",
       "requests": 10612932,
@@ -177,19 +171,25 @@
     },
     {
       "date": "2026-12-03",
-      "requests": 6261614,
+      "requests": 6261620,
       "pageViews": 317723,
       "uniques": 171818
+    },
+    {
+      "date": "2026-12-04",
+      "requests": 6276696,
+      "pageViews": 338555,
+      "uniques": 207612
     }
   ],
   "last24h": {
-    "requests": 6261614,
-    "pageViews": 317723,
-    "uniques": 171818
+    "requests": 6276696,
+    "pageViews": 338555,
+    "uniques": 207612
   },
   "last30d": {
-    "requests": 190246190,
-    "pageViews": 11863771,
-    "uniques": 3940844
+    "requests": 186162819,
+    "pageViews": 11480256,
+    "uniques": 3929400
   }
 }
