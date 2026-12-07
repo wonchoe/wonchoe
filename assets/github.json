@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "since": "2017-10-18",
   "repositories": {
     "total": 67,
@@ -9,17 +9,17 @@
     "scope": "all"
   },
   "commits": {
-    "total": 11609,
+    "total": 12142,
     "scope": "all"
   },
   "activity": {
-    "total": 11777,
-    "commits": 11609,
+    "total": 12310,
+    "commits": 12142,
     "restricted": 0,
     "scope": "all",
     "period": "all_time",
     "from": "2017-01-01",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
   },
   "years": [
     {
@@ -60,43 +60,43 @@
     },
     {
       "year": 2026,
-      "commits": 9540
+      "commits": 10073
     }
   ],
   "languages": [
     {
       "name": "Blade",
-      "share": 0.6120528339588812,
+      "share": 0.6120389542804153,
       "color": "#f7523f"
     },
     {
       "name": "Java",
-      "share": 0.24347366239147172,
+      "share": 0.24346814107703377,
       "color": "#b07219"
     },
     {
       "name": "PHP",
-      "share": 0.07432969952085848,
+      "share": 0.07434256433312701,
       "color": "#4F5D95"
     },
     {
       "name": "JavaScript",
-      "share": 0.02415883802132673,
+      "share": 0.024158290165185493,
       "color": "#f1e05a"
     },
     {
       "name": "Dart",
-      "share": 0.021282533204950892,
+      "share": 0.02128205057550873,
       "color": "#00B4AB"
     },
     {
       "name": "CSS",
-      "share": 0.007817542708543611,
+      "share": 0.0078173654281306,
       "color": "#663399"
     },
     {
       "name": "Other",
-      "share": 0.016884890193967293,
+      "share": 0.016892634140599112,
       "color": "#5B6785"
     }
   ],

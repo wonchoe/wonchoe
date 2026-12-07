@@ -1,195 +1,195 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "days": [
     {
-      "date": "2026-11-06",
-      "requests": 8675755,
-      "pageViews": 391601,
-      "uniques": 177685
-    },
-    {
       "date": "2026-11-07",
-      "requests": 6048522,
-      "pageViews": 347679,
+      "requests": 6048497,
+      "pageViews": 347678,
       "uniques": 151241
     },
     {
       "date": "2026-11-08",
-      "requests": 5819981,
-      "pageViews": 294453,
+      "requests": 5819978,
+      "pageViews": 294452,
       "uniques": 161910
     },
     {
       "date": "2026-11-09",
-      "requests": 7036943,
-      "pageViews": 316147,
-      "uniques": 129197
+      "requests": 7036795,
+      "pageViews": 316122,
+      "uniques": 129403
     },
     {
       "date": "2026-11-10",
-      "requests": 7181565,
-      "pageViews": 346911,
+      "requests": 7181534,
+      "pageViews": 346908,
       "uniques": 121923
     },
     {
       "date": "2026-11-11",
-      "requests": 7323048,
-      "pageViews": 336492,
-      "uniques": 249133
+      "requests": 7321620,
+      "pageViews": 336446,
+      "uniques": 249214
     },
     {
       "date": "2026-11-12",
-      "requests": 7071139,
-      "pageViews": 401671,
+      "requests": 7071113,
+      "pageViews": 401669,
       "uniques": 274100
     },
     {
       "date": "2026-11-13",
-      "requests": 7084525,
-      "pageViews": 468540,
+      "requests": 7086127,
+      "pageViews": 468671,
       "uniques": 369608
     },
     {
       "date": "2026-11-14",
-      "requests": 5299224,
-      "pageViews": 447157,
+      "requests": 5299284,
+      "pageViews": 447160,
       "uniques": 321218
     },
     {
       "date": "2026-11-15",
-      "requests": 4618339,
-      "pageViews": 418052,
+      "requests": 4618354,
+      "pageViews": 418051,
       "uniques": 303024
     },
     {
       "date": "2026-11-16",
-      "requests": 6630312,
-      "pageViews": 421668,
+      "requests": 6630180,
+      "pageViews": 421608,
       "uniques": 275540
     },
     {
       "date": "2026-11-17",
-      "requests": 7006444,
-      "pageViews": 446715,
+      "requests": 7006862,
+      "pageViews": 446741,
       "uniques": 333137
     },
     {
       "date": "2026-11-18",
-      "requests": 6326718,
-      "pageViews": 425763,
+      "requests": 6325891,
+      "pageViews": 425690,
       "uniques": 246532
     },
     {
       "date": "2026-11-19",
-      "requests": 5911959,
-      "pageViews": 314383,
-      "uniques": 158631
+      "requests": 5911466,
+      "pageViews": 314345,
+      "uniques": 158679
     },
     {
       "date": "2026-11-20",
-      "requests": 5556339,
-      "pageViews": 288769,
+      "requests": 5560209,
+      "pageViews": 288957,
       "uniques": 156558
     },
     {
       "date": "2026-11-21",
-      "requests": 4306777,
+      "requests": 4306789,
       "pageViews": 259702,
       "uniques": 139627
     },
     {
       "date": "2026-11-22",
-      "requests": 3978651,
-      "pageViews": 288906,
+      "requests": 3978514,
+      "pageViews": 288902,
       "uniques": 166517
     },
     {
       "date": "2026-11-23",
-      "requests": 5648771,
-      "pageViews": 354562,
-      "uniques": 148601
+      "requests": 5645974,
+      "pageViews": 354345,
+      "uniques": 148533
     },
     {
       "date": "2026-11-24",
-      "requests": 5628062,
-      "pageViews": 381936,
-      "uniques": 160401
+      "requests": 5626442,
+      "pageViews": 381810,
+      "uniques": 160334
     },
     {
       "date": "2026-11-25",
-      "requests": 6108697,
-      "pageViews": 373908,
-      "uniques": 137840
+      "requests": 6108066,
+      "pageViews": 373867,
+      "uniques": 137791
     },
     {
       "date": "2026-11-26",
-      "requests": 6266214,
-      "pageViews": 545846,
+      "requests": 6266133,
+      "pageViews": 545838,
       "uniques": 176692
     },
     {
       "date": "2026-11-27",
-      "requests": 6062508,
-      "pageViews": 338199,
+      "requests": 6062452,
+      "pageViews": 338192,
       "uniques": 351083
     },
     {
       "date": "2026-11-28",
-      "requests": 4603763,
-      "pageViews": 298229,
+      "requests": 4603513,
+      "pageViews": 298222,
       "uniques": 282422
     },
     {
       "date": "2026-11-29",
-      "requests": 4665290,
-      "pageViews": 297028,
-      "uniques": 151675
+      "requests": 4665882,
+      "pageViews": 297043,
+      "uniques": 151683
     },
     {
       "date": "2026-11-30",
-      "requests": 5677333,
-      "pageViews": 299561,
+      "requests": 5677280,
+      "pageViews": 299565,
       "uniques": 165777
     },
     {
       "date": "2026-12-01",
-      "requests": 6286833,
-      "pageViews": 320505,
+      "requests": 6286859,
+      "pageViews": 320508,
       "uniques": 308558
     },
     {
       "date": "2026-12-02",
-      "requests": 6189992,
-      "pageViews": 330532,
+      "requests": 6190002,
+      "pageViews": 330533,
       "uniques": 190918
     },
     {
       "date": "2026-12-03",
-      "requests": 6260564,
-      "pageViews": 317692,
+      "requests": 6261620,
+      "pageViews": 317723,
       "uniques": 171818
     },
     {
       "date": "2026-12-04",
-      "requests": 6277004,
-      "pageViews": 338608,
-      "uniques": 207556
+      "requests": 6276696,
+      "pageViews": 338555,
+      "uniques": 207612
     },
     {
       "date": "2026-12-05",
-      "requests": 4634905,
-      "pageViews": 261211,
-      "uniques": 241530
+      "requests": 4634757,
+      "pageViews": 261166,
+      "uniques": 241605
+    },
+    {
+      "date": "2026-12-06",
+      "requests": 4518952,
+      "pageViews": 264219,
+      "uniques": 214705
     }
   ],
   "last24h": {
-    "requests": 4634905,
-    "pageViews": 261211,
-    "uniques": 241530
+    "requests": 4518952,
+    "pageViews": 264219,
+    "uniques": 214705
   },
   "last30d": {
-    "requests": 180186177,
-    "pageViews": 10672426,
-    "uniques": 3933665
+    "requests": 176027841,
+    "pageViews": 10544688,
+    "uniques": 3973178
   }
 }
