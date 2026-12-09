@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "source": "Cloudflare / connected sites",
   "scope": "accessible_zones",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "period": {
-    "start": "2026-11-08",
-    "end": "2026-12-07",
+    "start": "2026-11-09",
+    "end": "2026-12-08",
     "days": 30
   },
   "siteCount": 64,
@@ -76,866 +76,866 @@
     "ffaeb3a6d972c88edd4530d9356df050ed7e419220df300f63e611b7fd16b398"
   ],
   "totals": {
-    "requests": 198632572,
-    "cachedRequests": 146459871,
-    "bytes": 4763813292634,
-    "cachedBytes": 3493458735229
+    "requests": 198609667,
+    "cachedRequests": 147138115,
+    "bytes": 4805805139952,
+    "cachedBytes": 3529196121529
   },
   "countries": [
     {
       "code": "SV",
       "name": "El Salvador",
-      "requests": 85544659
+      "requests": 85371760
     },
     {
       "code": "US",
       "name": "United States",
-      "requests": 29037836
+      "requests": 28827676
     },
     {
       "code": "VN",
       "name": "Vietnam",
-      "requests": 7904268
+      "requests": 7984612
     },
     {
       "code": "CN",
       "name": "China",
-      "requests": 4600469
-    },
-    {
-      "code": "TR",
-      "name": "Türkiye",
-      "requests": 4358007
+      "requests": 4621530
     },
     {
       "code": "BR",
       "name": "Brazil",
-      "requests": 4333460
+      "requests": 4472256
+    },
+    {
+      "code": "TR",
+      "name": "Türkiye",
+      "requests": 4141369
     },
     {
       "code": "CA",
       "name": "Canada",
-      "requests": 3219129
+      "requests": 3308119
     },
     {
       "code": "ID",
       "name": "Indonesia",
-      "requests": 3126230
+      "requests": 3197015
     },
     {
       "code": "SG",
       "name": "Singapore",
-      "requests": 2954404
+      "requests": 2919505
     },
     {
       "code": "IN",
       "name": "India",
-      "requests": 2842968
-    },
-    {
-      "code": "FR",
-      "name": "France",
-      "requests": 2836375
+      "requests": 2885740
     },
     {
       "code": "JP",
       "name": "Japan",
-      "requests": 2740652
+      "requests": 2882173
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "requests": 2733326
     },
     {
       "code": "MX",
       "name": "Mexico",
-      "requests": 2639617
-    },
-    {
-      "code": "BE",
-      "name": "Belgium",
-      "requests": 2516354
-    },
-    {
-      "code": "ES",
-      "name": "Spain",
-      "requests": 2478283
+      "requests": 2662853
     },
     {
       "code": "NL",
       "name": "Netherlands",
-      "requests": 2474985
+      "requests": 2539694
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "requests": 2504928
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "requests": 2466122
     },
     {
       "code": "RU",
       "name": "Russia",
-      "requests": 2013458
+      "requests": 1962792
     },
     {
       "code": "KR",
       "name": "South Korea",
-      "requests": 1851778
+      "requests": 1880847
     },
     {
       "code": "GB",
       "name": "United Kingdom",
-      "requests": 1743748
-    },
-    {
-      "code": "DE",
-      "name": "Germany",
-      "requests": 1690765
+      "requests": 1762446
     },
     {
       "code": "PE",
       "name": "Peru",
-      "requests": 1664802
+      "requests": 1669858
     },
     {
       "code": "TW",
       "name": "Taiwan",
-      "requests": 1653965
+      "requests": 1662090
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "requests": 1651402
     },
     {
       "code": "AU",
       "name": "Australia",
-      "requests": 1554288
+      "requests": 1560468
     },
     {
       "code": "CO",
       "name": "Colombia",
-      "requests": 1528215
+      "requests": 1552527
     },
     {
       "code": "TH",
       "name": "Thailand",
-      "requests": 1523767
+      "requests": 1526329
     },
     {
       "code": "MY",
       "name": "Malaysia",
-      "requests": 1145602
+      "requests": 1162675
     },
     {
       "code": "AR",
       "name": "Argentina",
-      "requests": 1038799
+      "requests": 1048517
     },
     {
       "code": "HK",
       "name": "Hong Kong SAR China",
-      "requests": 985403
+      "requests": 994314
     },
     {
       "code": "PH",
       "name": "Philippines",
-      "requests": 774959
+      "requests": 786134
     },
     {
       "code": "UA",
       "name": "Ukraine",
-      "requests": 742435
+      "requests": 746886
     },
     {
       "code": "EG",
       "name": "Egypt",
-      "requests": 661815
-    },
-    {
-      "code": "PL",
-      "name": "Poland",
-      "requests": 578010
+      "requests": 668182
     },
     {
       "code": "SE",
       "name": "Sweden",
-      "requests": 571092
+      "requests": 581901
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "requests": 569449
     },
     {
       "code": "SA",
       "name": "Saudi Arabia",
-      "requests": 542560
+      "requests": 540731
     },
     {
       "code": "NZ",
       "name": "New Zealand",
-      "requests": 530991
-    },
-    {
-      "code": "AE",
-      "name": "United Arab Emirates",
-      "requests": 502518
-    },
-    {
-      "code": "PK",
-      "name": "Pakistan",
-      "requests": 494056
+      "requests": 528898
     },
     {
       "code": "IR",
       "name": "Iran",
-      "requests": 493241
+      "requests": 501329
+    },
+    {
+      "code": "PK",
+      "name": "Pakistan",
+      "requests": 496603
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "requests": 495544
     },
     {
       "code": "BD",
       "name": "Bangladesh",
-      "requests": 471977
-    },
-    {
-      "code": "IT",
-      "name": "Italy",
-      "requests": 465804
+      "requests": 475437
     },
     {
       "code": "DZ",
       "name": "Algeria",
-      "requests": 445687
+      "requests": 455854
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "requests": 454671
     },
     {
       "code": "ZA",
       "name": "South Africa",
-      "requests": 442272
+      "requests": 420377
     },
     {
       "code": "CL",
       "name": "Chile",
-      "requests": 418317
+      "requests": 416511
     },
     {
       "code": "UY",
       "name": "Uruguay",
-      "requests": 411574
+      "requests": 410221
     },
     {
       "code": "EC",
       "name": "Ecuador",
-      "requests": 406104
+      "requests": 404366
     },
     {
       "code": "MA",
       "name": "Morocco",
-      "requests": 398589
+      "requests": 400465
     },
     {
       "code": "IL",
       "name": "Israel",
-      "requests": 309387
+      "requests": 312795
     },
     {
       "code": "CH",
       "name": "Switzerland",
-      "requests": 305495
-    },
-    {
-      "code": "IQ",
-      "name": "Iraq",
-      "requests": 295139
+      "requests": 298504
     },
     {
       "code": "DK",
       "name": "Denmark",
-      "requests": 290085
+      "requests": 297237
+    },
+    {
+      "code": "IQ",
+      "name": "Iraq",
+      "requests": 294588
     },
     {
       "code": "AT",
       "name": "Austria",
-      "requests": 265865
+      "requests": 263689
     },
     {
       "code": "TN",
       "name": "Tunisia",
-      "requests": 210331
+      "requests": 216831
     },
     {
       "code": "UZ",
       "name": "Uzbekistan",
-      "requests": 199314
+      "requests": 203264
     },
     {
       "code": "RO",
       "name": "Romania",
-      "requests": 188971
+      "requests": 187940
     },
     {
       "code": "VE",
       "name": "Venezuela",
-      "requests": 186777
+      "requests": 187607
     },
     {
       "code": "PT",
       "name": "Portugal",
-      "requests": 186052
+      "requests": 180945
     },
     {
       "code": "NO",
       "name": "Norway",
-      "requests": 167712
+      "requests": 168423
     },
     {
       "code": "FI",
       "name": "Finland",
-      "requests": 161736
-    },
-    {
-      "code": "OM",
-      "name": "Oman",
-      "requests": 158389
+      "requests": 162945
     },
     {
       "code": "BO",
       "name": "Bolivia",
-      "requests": 156803
+      "requests": 162376
     },
     {
-      "code": "JO",
-      "name": "Jordan",
-      "requests": 155489
-    },
-    {
-      "code": "NG",
-      "name": "Nigeria",
-      "requests": 151155
-    },
-    {
-      "code": "KZ",
-      "name": "Kazakhstan",
-      "requests": 150593
+      "code": "OM",
+      "name": "Oman",
+      "requests": 158040
     },
     {
       "code": "CR",
       "name": "Costa Rica",
-      "requests": 142307
+      "requests": 156105
+    },
+    {
+      "code": "JO",
+      "name": "Jordan",
+      "requests": 154111
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria",
+      "requests": 153982
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "requests": 150526
     },
     {
       "code": "KE",
       "name": "Kenya",
-      "requests": 138358
+      "requests": 137925
     },
     {
       "code": "GT",
       "name": "Guatemala",
-      "requests": 130544
+      "requests": 128807
     },
     {
       "code": "AZ",
       "name": "Azerbaijan",
-      "requests": 126051
+      "requests": 126580
     },
     {
       "code": "RE",
       "name": "Réunion",
-      "requests": 125344
+      "requests": 125701
     },
     {
       "code": "BN",
       "name": "Brunei",
-      "requests": 115534
-    },
-    {
-      "code": "IE",
-      "name": "Ireland",
-      "requests": 107495
+      "requests": 118756
     },
     {
       "code": "DO",
       "name": "Dominican Republic",
-      "requests": 107257
+      "requests": 110483
     },
     {
-      "code": "MM",
-      "name": "Myanmar (Burma)",
-      "requests": 94243
-    },
-    {
-      "code": "CZ",
-      "name": "Czechia",
-      "requests": 90217
+      "code": "IE",
+      "name": "Ireland",
+      "requests": 107248
     },
     {
       "code": "HU",
       "name": "Hungary",
-      "requests": 88536
+      "requests": 94491
     },
     {
-      "code": "HN",
-      "name": "Honduras",
-      "requests": 86842
+      "code": "MM",
+      "name": "Myanmar (Burma)",
+      "requests": 88359
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "requests": 87052
     },
     {
       "code": "LT",
       "name": "Lithuania",
-      "requests": 84492
-    },
-    {
-      "code": "BY",
-      "name": "Belarus",
-      "requests": 82830
+      "requests": 85039
     },
     {
       "code": "KW",
       "name": "Kuwait",
-      "requests": 82825
+      "requests": 83745
+    },
+    {
+      "code": "BY",
+      "name": "Belarus",
+      "requests": 81597
     },
     {
       "code": "PY",
       "name": "Paraguay",
-      "requests": 78405
+      "requests": 80755
     },
     {
-      "code": "QA",
-      "name": "Qatar",
-      "requests": 77729
-    },
-    {
-      "code": "NI",
-      "name": "Nicaragua",
-      "requests": 76214
+      "code": "HN",
+      "name": "Honduras",
+      "requests": 79684
     },
     {
       "code": "PR",
       "name": "Puerto Rico",
-      "requests": 74367
+      "requests": 76952
+    },
+    {
+      "code": "NI",
+      "name": "Nicaragua",
+      "requests": 75940
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "requests": 75587
     },
     {
       "code": "NP",
       "name": "Nepal",
-      "requests": 74248
+      "requests": 75268
     },
     {
       "code": "KH",
       "name": "Cambodia",
-      "requests": 72213
-    },
-    {
-      "code": "TT",
-      "name": "Trinidad & Tobago",
-      "requests": 63019
+      "requests": 73630
     },
     {
       "code": "GR",
       "name": "Greece",
-      "requests": 62885
+      "requests": 64796
+    },
+    {
+      "code": "TT",
+      "name": "Trinidad & Tobago",
+      "requests": 63321
     },
     {
       "code": "LV",
       "name": "Latvia",
-      "requests": 61180
-    },
-    {
-      "code": "BG",
-      "name": "Bulgaria",
-      "requests": 59552
+      "requests": 60094
     },
     {
       "code": "PA",
       "name": "Panama",
-      "requests": 59161
+      "requests": 58840
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "requests": 57749
     },
     {
       "code": "KG",
       "name": "Kyrgyzstan",
-      "requests": 54984
+      "requests": 54837
     },
     {
       "code": "JM",
       "name": "Jamaica",
-      "requests": 52692
+      "requests": 51269
     },
     {
       "code": "EE",
       "name": "Estonia",
-      "requests": 48573
-    },
-    {
-      "code": "AL",
-      "name": "Albania",
-      "requests": 44038
-    },
-    {
-      "code": "SK",
-      "name": "Slovakia",
-      "requests": 42034
-    },
-    {
-      "code": "LK",
-      "name": "Sri Lanka",
-      "requests": 40925
-    },
-    {
-      "code": "AM",
-      "name": "Armenia",
-      "requests": 40828
+      "requests": 49119
     },
     {
       "code": "GE",
       "name": "Georgia",
-      "requests": 40164
+      "requests": 44128
+    },
+    {
+      "code": "AL",
+      "name": "Albania",
+      "requests": 43742
+    },
+    {
+      "code": "LK",
+      "name": "Sri Lanka",
+      "requests": 41806
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "requests": 41442
     },
     {
       "code": "ET",
       "name": "Ethiopia",
-      "requests": 40160
+      "requests": 40281
     },
     {
       "code": "CI",
       "name": "Côte d’Ivoire",
-      "requests": 39754
+      "requests": 39742
+    },
+    {
+      "code": "AM",
+      "name": "Armenia",
+      "requests": 39329
     },
     {
       "code": "LB",
       "name": "Lebanon",
-      "requests": 37303
+      "requests": 36941
     },
     {
       "code": "PS",
       "name": "Palestinian Territories",
-      "requests": 36848
+      "requests": 36792
     },
     {
       "code": "GH",
       "name": "Ghana",
-      "requests": 35391
-    },
-    {
-      "code": "RS",
-      "name": "Serbia",
-      "requests": 34884
+      "requests": 35854
     },
     {
       "code": "HR",
       "name": "Croatia",
-      "requests": 32939
+      "requests": 33882
     },
     {
-      "code": "MD",
-      "name": "Moldova",
-      "requests": 31069
-    },
-    {
-      "code": "MO",
-      "name": "Macao SAR China",
-      "requests": 30786
+      "code": "RS",
+      "name": "Serbia",
+      "requests": 33879
     },
     {
       "code": "BH",
       "name": "Bahrain",
-      "requests": 30421
+      "requests": 31231
+    },
+    {
+      "code": "MO",
+      "name": "Macao SAR China",
+      "requests": 30649
+    },
+    {
+      "code": "MD",
+      "name": "Moldova",
+      "requests": 30357
     },
     {
       "code": "SY",
       "name": "Syria",
-      "requests": 29761
+      "requests": 29490
     },
     {
       "code": "LA",
       "name": "Laos",
-      "requests": 26611
+      "requests": 26017
     },
     {
       "code": "LY",
       "name": "Libya",
-      "requests": 24939
+      "requests": 24973
     },
     {
       "code": "SN",
       "name": "Senegal",
-      "requests": 24182
+      "requests": 23922
     },
     {
       "code": "BA",
       "name": "Bosnia & Herzegovina",
-      "requests": 23410
-    },
-    {
-      "code": "UG",
-      "name": "Uganda",
-      "requests": 22264
-    },
-    {
-      "code": "TJ",
-      "name": "Tajikistan",
-      "requests": 22237
+      "requests": 23095
     },
     {
       "code": "VI",
       "name": "U.S. Virgin Islands",
-      "requests": 21844
+      "requests": 22555
+    },
+    {
+      "code": "UG",
+      "name": "Uganda",
+      "requests": 22310
     },
     {
       "code": "SI",
       "name": "Slovenia",
-      "requests": 21328
+      "requests": 21638
     },
     {
       "code": "MN",
       "name": "Mongolia",
-      "requests": 20073
+      "requests": 20935
     },
     {
       "code": "BS",
       "name": "Bahamas",
-      "requests": 18730
+      "requests": 19867
     },
     {
       "code": "MG",
       "name": "Madagascar",
-      "requests": 17698
+      "requests": 17694
+    },
+    {
+      "code": "TJ",
+      "name": "Tajikistan",
+      "requests": 17189
     },
     {
       "code": "BZ",
       "name": "Belize",
-      "requests": 17105
-    },
-    {
-      "code": "RW",
-      "name": "Rwanda",
-      "requests": 15310
+      "requests": 16836
     },
     {
       "code": "AO",
       "name": "Angola",
-      "requests": 15279
+      "requests": 15633
     },
     {
       "code": "MQ",
       "name": "Martinique",
-      "requests": 14099
+      "requests": 14012
+    },
+    {
+      "code": "RW",
+      "name": "Rwanda",
+      "requests": 13512
     },
     {
       "code": "XK",
       "name": "Kosovo",
-      "requests": 12365
+      "requests": 12245
     },
     {
       "code": "BB",
       "name": "Barbados",
-      "requests": 11891
+      "requests": 11856
     },
     {
       "code": "BF",
       "name": "Burkina Faso",
-      "requests": 11283
-    },
-    {
-      "code": "TZ",
-      "name": "Tanzania",
-      "requests": 10879
+      "requests": 11331
     },
     {
       "code": "GU",
       "name": "Guam",
-      "requests": 10499
+      "requests": 11331
     },
     {
       "code": "GA",
       "name": "Gabon",
-      "requests": 10493
+      "requests": 10563
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania",
+      "requests": 10502
     },
     {
       "code": "AS",
       "name": "American Samoa",
-      "requests": 9224
+      "requests": 9285
     },
     {
       "code": "TG",
       "name": "Togo",
-      "requests": 8868
+      "requests": 8957
     },
     {
       "code": "ZW",
       "name": "Zimbabwe",
-      "requests": 8768
+      "requests": 8811
     },
     {
       "code": "BT",
       "name": "Bhutan",
-      "requests": 8426
+      "requests": 8322
     },
     {
       "code": "CG",
       "name": "Congo - Brazzaville",
-      "requests": 8314
+      "requests": 8243
     },
     {
       "code": "MK",
       "name": "North Macedonia",
-      "requests": 8291
-    },
-    {
-      "code": "MT",
-      "name": "Malta",
-      "requests": 8135
+      "requests": 8143
     },
     {
       "code": "LU",
       "name": "Luxembourg",
-      "requests": 8101
+      "requests": 8004
     },
     {
-      "code": "MV",
-      "name": "Maldives",
-      "requests": 7591
-    },
-    {
-      "code": "CY",
-      "name": "Cyprus",
-      "requests": 6983
-    },
-    {
-      "code": "GY",
-      "name": "Guyana",
-      "requests": 6905
-    },
-    {
-      "code": "ZM",
-      "name": "Zambia",
-      "requests": 6797
-    },
-    {
-      "code": "BW",
-      "name": "Botswana",
-      "requests": 6702
-    },
-    {
-      "code": "SR",
-      "name": "Suriname",
-      "requests": 6698
+      "code": "MT",
+      "name": "Malta",
+      "requests": 7903
     },
     {
       "code": "YE",
       "name": "Yemen",
-      "requests": 6573
+      "requests": 7827
+    },
+    {
+      "code": "MV",
+      "name": "Maldives",
+      "requests": 7805
+    },
+    {
+      "code": "GY",
+      "name": "Guyana",
+      "requests": 6733
+    },
+    {
+      "code": "SR",
+      "name": "Suriname",
+      "requests": 6729
+    },
+    {
+      "code": "BW",
+      "name": "Botswana",
+      "requests": 6676
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia",
+      "requests": 6646
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "requests": 6572
     },
     {
       "code": "AD",
       "name": "Andorra",
-      "requests": 6476
+      "requests": 6477
     },
     {
       "code": "MP",
       "name": "Northern Mariana Islands",
-      "requests": 5850
-    },
-    {
-      "code": "LC",
-      "name": "St. Lucia",
-      "requests": 5590
+      "requests": 5951
     },
     {
       "code": "CM",
       "name": "Cameroon",
-      "requests": 5512
+      "requests": 5653
+    },
+    {
+      "code": "LC",
+      "name": "St. Lucia",
+      "requests": 5587
     },
     {
       "code": "IS",
       "name": "Iceland",
-      "requests": 5501
+      "requests": 5549
     },
     {
       "code": "SB",
       "name": "Solomon Islands",
-      "requests": 5299
-    },
-    {
-      "code": "ML",
-      "name": "Mali",
-      "requests": 4974
+      "requests": 5312
     },
     {
       "code": "TC",
       "name": "Turks & Caicos Islands",
-      "requests": 4891
+      "requests": 5147
+    },
+    {
+      "code": "ML",
+      "name": "Mali",
+      "requests": 5012
     },
     {
       "code": "CD",
       "name": "Congo - Kinshasa",
-      "requests": 4676
+      "requests": 4833
     },
     {
       "code": "GP",
       "name": "Guadeloupe",
-      "requests": 4628
+      "requests": 4571
     },
     {
       "code": "MU",
       "name": "Mauritius",
-      "requests": 4384
+      "requests": 4457
     },
     {
       "code": "BM",
       "name": "Bermuda",
-      "requests": 4129
+      "requests": 4151
     },
     {
       "code": "BJ",
       "name": "Benin",
-      "requests": 3908
-    },
-    {
-      "code": "AF",
-      "name": "Afghanistan",
-      "requests": 3665
+      "requests": 3928
     },
     {
       "code": "VG",
       "name": "British Virgin Islands",
-      "requests": 3644
+      "requests": 3701
     },
     {
       "code": "MZ",
       "name": "Mozambique",
-      "requests": 3611
+      "requests": 3605
+    },
+    {
+      "code": "AF",
+      "name": "Afghanistan",
+      "requests": 3574
     },
     {
       "code": "AW",
       "name": "Aruba",
-      "requests": 3372
+      "requests": 3378
     },
     {
       "code": "MW",
       "name": "Malawi",
-      "requests": 3290
+      "requests": 3299
     },
     {
       "code": "NC",
       "name": "New Caledonia",
-      "requests": 3006
+      "requests": 3017
     },
     {
       "code": "MF",
       "name": "St. Martin",
-      "requests": 2949
-    },
-    {
-      "code": "SD",
-      "name": "Sudan",
-      "requests": 2713
-    },
-    {
-      "code": "ME",
-      "name": "Montenegro",
-      "requests": 2654
+      "requests": 2929
     },
     {
       "code": "IM",
       "name": "Isle of Man",
-      "requests": 2599
+      "requests": 2737
+    },
+    {
+      "code": "ME",
+      "name": "Montenegro",
+      "requests": 2709
+    },
+    {
+      "code": "SD",
+      "name": "Sudan",
+      "requests": 2705
     },
     {
       "code": "FJ",
       "name": "Fiji",
-      "requests": 2491
+      "requests": 2501
     },
     {
       "code": "MR",
       "name": "Mauritania",
-      "requests": 2486
+      "requests": 2459
     },
     {
       "code": "CU",
       "name": "Cuba",
-      "requests": 2380
+      "requests": 2400
     },
     {
       "code": "NA",
       "name": "Namibia",
-      "requests": 2372
+      "requests": 2291
     },
     {
       "code": "MC",
@@ -945,12 +945,12 @@
     {
       "code": "YT",
       "name": "Mayotte",
-      "requests": 1990
+      "requests": 1979
     },
     {
       "code": "DM",
       "name": "Dominica",
-      "requests": 1928
+      "requests": 1930
     },
     {
       "code": "SC",
@@ -960,22 +960,22 @@
     {
       "code": "SO",
       "name": "Somalia",
-      "requests": 1572
-    },
-    {
-      "code": "CW",
-      "name": "Curaçao",
-      "requests": 1562
-    },
-    {
-      "code": "VU",
-      "name": "Vanuatu",
-      "requests": 1548
+      "requests": 1546
     },
     {
       "code": "AG",
       "name": "Antigua & Barbuda",
-      "requests": 1538
+      "requests": 1512
+    },
+    {
+      "code": "VU",
+      "name": "Vanuatu",
+      "requests": 1464
+    },
+    {
+      "code": "CW",
+      "name": "Curaçao",
+      "requests": 1227
     },
     {
       "code": "GM",
@@ -985,12 +985,12 @@
     {
       "code": "KY",
       "name": "Cayman Islands",
-      "requests": 1207
+      "requests": 1210
     },
     {
       "code": "HT",
       "name": "Haiti",
-      "requests": 1177
+      "requests": 1207
     },
     {
       "code": "CV",
@@ -1000,32 +1000,37 @@
     {
       "code": "GF",
       "name": "French Guiana",
-      "requests": 999
-    },
-    {
-      "code": "VC",
-      "name": "St. Vincent & Grenadines",
-      "requests": 977
+      "requests": 1019
     },
     {
       "code": "GD",
       "name": "Grenada",
-      "requests": 974
+      "requests": 985
+    },
+    {
+      "code": "VC",
+      "name": "St. Vincent & Grenadines",
+      "requests": 983
     },
     {
       "code": "JE",
       "name": "Jersey",
-      "requests": 845
+      "requests": 831
     },
     {
       "code": "FM",
       "name": "Micronesia",
-      "requests": 819
+      "requests": 810
     },
     {
       "code": "FO",
       "name": "Faroe Islands",
       "requests": 785
+    },
+    {
+      "code": "AX",
+      "name": "Åland Islands",
+      "requests": 682
     },
     {
       "code": "GI",
@@ -1035,42 +1040,37 @@
     {
       "code": "NE",
       "name": "Niger",
-      "requests": 610
-    },
-    {
-      "code": "SX",
-      "name": "Sint Maarten",
-      "requests": 583
+      "requests": 619
     },
     {
       "code": "SL",
       "name": "Sierra Leone",
-      "requests": 579
+      "requests": 596
     },
     {
-      "code": "AX",
-      "name": "Åland Islands",
-      "requests": 529
+      "code": "SX",
+      "name": "Sint Maarten",
+      "requests": 582
     },
     {
       "code": "PG",
       "name": "Papua New Guinea",
-      "requests": 498
+      "requests": 507
     },
     {
       "code": "GN",
       "name": "Guinea",
-      "requests": 491
+      "requests": 493
     },
     {
       "code": "GG",
       "name": "Guernsey",
-      "requests": 435
+      "requests": 432
     },
     {
       "code": "KN",
       "name": "St. Kitts & Nevis",
-      "requests": 412
+      "requests": 416
     },
     {
       "code": "LR",
@@ -1080,27 +1080,27 @@
     {
       "code": "LS",
       "name": "Lesotho",
-      "requests": 349
-    },
-    {
-      "code": "SZ",
-      "name": "Eswatini",
-      "requests": 304
-    },
-    {
-      "code": "CF",
-      "name": "Central African Republic",
-      "requests": 280
-    },
-    {
-      "code": "DJ",
-      "name": "Djibouti",
-      "requests": 199
+      "requests": 356
     },
     {
       "code": "TL",
       "name": "Timor-Leste",
-      "requests": 199
+      "requests": 320
+    },
+    {
+      "code": "SZ",
+      "name": "Eswatini",
+      "requests": 307
+    },
+    {
+      "code": "CF",
+      "name": "Central African Republic",
+      "requests": 281
+    },
+    {
+      "code": "DJ",
+      "name": "Djibouti",
+      "requests": 200
     },
     {
       "code": "AI",
@@ -1110,22 +1110,22 @@
     {
       "code": "SS",
       "name": "South Sudan",
-      "requests": 182
+      "requests": 181
     },
     {
       "code": "TD",
       "name": "Chad",
-      "requests": 178
+      "requests": 179
     },
     {
       "code": "ST",
       "name": "São Tomé & Príncipe",
-      "requests": 165
+      "requests": 155
     },
     {
       "code": "BI",
       "name": "Burundi",
-      "requests": 123
+      "requests": 125
     },
     {
       "code": "WS",
@@ -1135,16 +1135,16 @@
     {
       "code": "BQ",
       "name": "Caribbean Netherlands",
-      "requests": 96
-    },
-    {
-      "code": "GW",
-      "name": "Guinea-Bissau",
-      "requests": 90
+      "requests": 91
     },
     {
       "code": "SM",
       "name": "San Marino",
+      "requests": 86
+    },
+    {
+      "code": "GW",
+      "name": "Guinea-Bissau",
       "requests": 84
     },
     {
@@ -1155,12 +1155,12 @@
     {
       "code": "CK",
       "name": "Cook Islands",
-      "requests": 65
+      "requests": 67
     },
     {
       "code": "PF",
       "name": "French Polynesia",
-      "requests": 43
+      "requests": 46
     },
     {
       "code": "KM",
@@ -1178,13 +1178,13 @@
       "requests": 27
     },
     {
-      "code": "PM",
-      "name": "St. Pierre & Miquelon",
-      "requests": 24
-    },
-    {
       "code": "KI",
       "name": "Kiribati",
+      "requests": 22
+    },
+    {
+      "code": "PM",
+      "name": "St. Pierre & Miquelon",
       "requests": 22
     },
     {
@@ -1228,14 +1228,14 @@
       "requests": 5
     },
     {
-      "code": "IO",
-      "name": "British Indian Ocean Territory",
-      "requests": 3
-    },
-    {
       "code": "WF",
       "name": "Wallis & Futuna",
       "requests": 3
+    },
+    {
+      "code": "IO",
+      "name": "British Indian Ocean Territory",
+      "requests": 2
     },
     {
       "code": "BL",
@@ -1248,5 +1248,5 @@
       "requests": 1
     }
   ],
-  "unknownRequests": 5565
+  "unknownRequests": 5528
 }
