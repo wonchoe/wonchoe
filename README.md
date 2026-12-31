@@ -89,9 +89,9 @@ One operator, from the first pixel to the production cluster.
 
 <!-- CF-STATS:START -->
 
-**155,143,034** requests &nbsp;·&nbsp; **8,500,710** page views &nbsp;·&nbsp; **2,857,418** unique visitors &nbsp; over the last 30 days
+**154,241,111** requests &nbsp;·&nbsp; **8,447,788** page views &nbsp;·&nbsp; **2,825,858** unique visitors &nbsp; over the last 30 days
 
-<sub>Yesterday alone: 4,843,062 requests from 99,197 people. Refreshed 2026-12-30 by the workflow above.</sub>
+<sub>Yesterday alone: 4,775,356 requests from 105,090 people. Refreshed 2026-12-31 by the workflow above.</sub>
 
 <!-- CF-STATS:END -->
 
@@ -200,13 +200,13 @@ A separate [image-processing project](https://github.com/wonchoe/image-processin
 <div align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/github-mobile.svg">
-    <img src="assets/github.svg" width="100%" alt="68 owned repositories, public and private; 14,587 all-time GitHub commit contributions (public + private); 14,756 all-time contributions (public + private). Commits follow GitHub contribution rules. Public and private non-fork repository languages by code size: Blade 61.0%, Java 24.3%, PHP 7.4%, JavaScript 2.5%, Dart 2.1%, CSS 0.8%, Other 1.9%. Updated 2026-12-30.">
+    <img src="assets/github.svg" width="100%" alt="68 owned repositories, public and private; 14,615 all-time GitHub commit contributions (public + private); 14,784 all-time contributions (public + private). Commits follow GitHub contribution rules. Public and private non-fork repository languages by code size: Blade 61.0%, Java 24.3%, PHP 7.4%, JavaScript 2.5%, Dart 2.1%, CSS 0.8%, Other 1.9%. Updated 2026-12-31.">
   </picture>
 </div>
 
-68 owned repositories, public and private; 14,587 all-time GitHub commit contributions (public + private); 14,756 all-time contributions (public + private).
+68 owned repositories, public and private; 14,615 all-time GitHub commit contributions (public + private); 14,784 all-time contributions (public + private).
 
-<sub>Commit counts follow <a href="https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference">GitHub contribution rules</a>; they are not a count of every commit on every branch. Languages reflect public and private, non-fork repositories. Snapshot: 2026-12-30 (UTC).</sub>
+<sub>Commit counts follow <a href="https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference">GitHub contribution rules</a>; they are not a count of every commit on every branch. Languages reflect public and private, non-fork repositories. Snapshot: 2026-12-31 (UTC).</sub>
 
 <!-- GH-STATS:END -->
 
