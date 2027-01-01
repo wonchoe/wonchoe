@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "note": "totals since December 2025",
   "metrics": [
     {
       "label": "messages",
-      "value": "10,046,873"
+      "value": "10,082,310"
     },
     {
       "label": "searches",
-      "value": "472,759"
+      "value": "473,981"
     },
     {
       "label": "photos shared",
-      "value": "190,318"
+      "value": "191,052"
     },
     {
       "label": "friendships",
-      "value": "128,614"
+      "value": "129,000"
     },
     {
       "label": "calls connected",
-      "value": "106,933"
+      "value": "107,236"
     },
     {
       "label": "rooms opened",
-      "value": "5,787"
+      "value": "5,796"
     }
   ],
   "yesterday": [
     {
       "label": "messages",
-      "value": "52,317"
+      "value": "35,443"
     },
     {
       "label": "searches",
-      "value": "2,312"
+      "value": "1,563"
     },
     {
       "label": "photos",
-      "value": "1,202"
+      "value": "734"
     },
     {
       "label": "calls",
-      "value": "459"
+      "value": "303"
     }
   ]
 }
